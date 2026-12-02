@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Published pages only. Never list drafts, planned articles or 404.html.
+     `py tools/site.py check` verifies every entry. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://n-bermparis.xyz/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/research.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/events.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/a-prime-suspect.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/between-rock-and-reason.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/toys-of-cryptography/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/toys-of-cryptography/secrets-between-matrices.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/chat-control-watch-dogs.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/plasma-entropy.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/wiki.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/library.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/resources.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/paintings.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/documentaries.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/art/books.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/contact/secure.html</loc><lastmod>2026-12-01</lastmod></url>
+</urlset>

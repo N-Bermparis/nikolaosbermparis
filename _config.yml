@@ -1,0 +1,7 @@
+# GitHub Pages build settings.
+# The site is plain HTML, CSS and JavaScript; GitHub Pages (Jekyll) only copies it.
+# Files listed here stay in the repository but are not published on the website.
+exclude:
+  - README.md
+  - CHANGELOG.md
+  - tools/
