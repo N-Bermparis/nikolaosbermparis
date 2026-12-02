@@ -1,0 +1,5 @@
+# n-bermparis.xyz
+User-agent: *
+Allow: /
+
+Sitemap: https://n-bermparis.xyz/sitemap.xml

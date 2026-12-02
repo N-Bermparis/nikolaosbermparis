@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="t">
+  <title id="t">One round of a Feistel network: R passes through the round function F with key K, is XORed into L, and the halves swap</title>
+  <rect width="240" height="180" fill="#ffffff"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#0f172a" text-anchor="middle">
+    <!-- inputs -->
+    <rect x="30" y="14" width="56" height="24" fill="#f5f7fa" stroke="#1e293b"/>
+    <text x="58" y="31">L<tspan font-size="9" dy="3">i</tspan></text>
+    <rect x="154" y="14" width="56" height="24" fill="#f5f7fa" stroke="#1e293b"/>
+    <text x="182" y="31">R<tspan font-size="9" dy="3">i</tspan></text>
+    <!-- round function -->
+    <rect x="104" y="58" width="32" height="26" fill="#0f172a"/>
+    <text x="120" y="76" fill="#ffffff" font-style="italic">F</text>
+    <text x="120" y="52" font-size="10" fill="#475569">K<tspan font-size="7" dy="2">i</tspan></text>
+    <!-- xor -->
+    <circle cx="58" cy="71" r="9" fill="#ffffff" stroke="#1e293b"/>
+    <path d="M49 71h18M58 62v18" stroke="#1e293b"/>
+    <!-- outputs -->
+    <rect x="30" y="142" width="56" height="24" fill="#f5f7fa" stroke="#1e293b"/>
+    <text x="58" y="159">L<tspan font-size="9" dy="3">i+1</tspan></text>
+    <rect x="154" y="142" width="56" height="24" fill="#f5f7fa" stroke="#1e293b"/>
+    <text x="182" y="159">R<tspan font-size="9" dy="3">i+1</tspan></text>
+  </g>
+  <g fill="none" stroke="#1e3a8a" stroke-width="1.6">
+    <path d="M58 38v24"/>
+    <path d="M182 38v33h-46"/>
+    <path d="M104 71h-37"/>
+    <path d="M58 80v18l124 34v10"/>
+    <path d="M182 71v8l-124 53v10"/>
+  </g>
+</svg>

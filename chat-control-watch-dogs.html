@@ -1,310 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>When Watch Dogs Stops Feeling Fictional: Chat Control, Encryption and Digital Trust</title>
-    <meta
-        name="description"
-        content="An analysis of the EU's 2026 ePrivacy derogation, voluntary scanning of private communications, end-to-end encryption and the surveillance architecture imagined by Watch Dogs."
-    >
-
-    <link rel="icon" type="image/x-icon" href="images/pixel image.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-        rel="stylesheet"
-    >
-    <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        .hero {
-            background: transparent;
-            padding-bottom: 20px;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 2.8rem;
-            margin-bottom: 10px;
-        }
-
-        .hero h2 {
-            max-width: 760px;
-            margin: 0 auto 12px;
-            color: #555;
-            font-size: 1.35rem;
-            font-weight: 400;
-            line-height: 1.4;
-        }
-
-        .meta-info {
-            margin-bottom: 40px;
-            color: #666;
-            font-style: italic;
-        }
-
-        .scientific-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .scientific-content p {
-            margin-bottom: 24px;
-            font-size: 1.1rem;
-            line-height: 1.75;
-            text-align: justify;
-        }
-
-        .scientific-content h2 {
-            margin-top: 50px;
-            margin-bottom: 25px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #eee;
-            font-size: 1.8rem;
-            text-align: left;
-        }
-
-        .scientific-content h3 {
-            margin-top: 35px;
-            margin-bottom: 15px;
-            color: #2c3e50;
-            font-size: 1.4rem;
-        }
-
-        .scientific-content ul {
-            margin: 0 0 28px 24px;
-            font-size: 1.08rem;
-            line-height: 1.7;
-        }
-
-        .scientific-content li {
-            margin-bottom: 10px;
-        }
-
-        figure {
-            margin: 40px 0;
-            text-align: center;
-        }
-
-        figcaption {
-            margin-top: 10px;
-            color: #666;
-            font-size: 0.9rem;
-            font-style: italic;
-            line-height: 1.45;
-        }
-
-        figcaption a {
-            color: #0f172a;
-        }
-
-        .fixed-size-img {
-            display: block;
-            width: 100%;
-            max-width: 700px;
-            height: 390px;
-            margin: 0 auto;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            object-fit: cover;
-        }
-
-        .contain-img {
-            object-fit: contain;
-            background: #f4f4f4;
-        }
-
-        .status-box,
-        .analysis-box,
-        .warning-box {
-            margin: 32px 0;
-            padding: 22px 24px;
-            border-left: 4px solid #1e293b;
-            background: #f8fafc;
-        }
-
-        .warning-box {
-            border-left-color: #8b5e00;
-            background: #fffaf0;
-        }
-
-        .status-box h3,
-        .analysis-box h3,
-        .warning-box h3 {
-            margin: 0 0 10px;
-            font-size: 1.25rem;
-        }
-
-        .status-box p,
-        .analysis-box p,
-        .warning-box p {
-            margin-bottom: 0;
-            font-size: 1.04rem;
-            text-align: left;
-        }
-
-        .comparison-table {
-            width: 100%;
-            margin: 32px 0;
-            border-collapse: collapse;
-            font-size: 1rem;
-        }
-
-        .comparison-table th,
-        .comparison-table td {
-            padding: 14px;
-            border: 1px solid #ddd;
-            text-align: left;
-            vertical-align: top;
-        }
-
-        .comparison-table th {
-            background: #f3f4f6;
-        }
-
-        .timeline {
-            margin: 30px 0;
-            padding-left: 22px;
-            border-left: 2px solid #cbd5e1;
-        }
-
-        .timeline-item {
-            position: relative;
-            margin-bottom: 24px;
-            padding-left: 18px;
-        }
-
-        .timeline-item::before {
-            position: absolute;
-            top: 7px;
-            left: -29px;
-            width: 12px;
-            height: 12px;
-            border: 2px solid #fff;
-            border-radius: 50%;
-            background: #1e293b;
-            box-shadow: 0 0 0 1px #1e293b;
-            content: "";
-        }
-
-        .timeline-date {
-            display: block;
-            margin-bottom: 4px;
-            font-weight: 700;
-        }
-
-        .reference-list {
-            padding-left: 22px;
-            font-size: 0.98rem;
-            line-height: 1.65;
-        }
-
-        .reference-list li {
-            margin-bottom: 12px;
-        }
-
-        .reference-list a {
-            overflow-wrap: anywhere;
-            color: #0f172a;
-        }
-
-        .image-note {
-            margin-top: 50px;
-            padding: 18px 20px;
-            border: 1px solid #e5e7eb;
-            background: #fafafa;
-            color: #555;
-            font-size: 0.92rem;
-            line-height: 1.55;
-        }
-
-        @media (max-width: 720px) {
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-
-            .hero h2 {
-                font-size: 1.15rem;
-            }
-
-            .scientific-content p {
-                text-align: left;
-            }
-
-            .fixed-size-img {
-                height: 280px;
-            }
-
-            .comparison-table {
-                font-size: 0.92rem;
-            }
-
-            .comparison-table th,
-            .comparison-table td {
-                padding: 10px;
-            }
-        }
-    </style>
+<!-- site-head:start (generated by tools/site.py sync) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="images/web/favicon-32.png">
+<link rel="apple-touch-icon" href="images/web/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Journal &#8212; Nikolaos Bermparis" href="feed.xml">
+<link rel="preload" href="assets/fonts/crimson-pro/crimson-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="js/site.js" defer></script>
+<!-- site-head:end -->
+<title>When Watch Dogs Stops Feeling Fictional: Chat Control, Encryption and Digital Trust — Nikolaos Bermparis</title>
+<meta name="description" content="An analysis of the EU's 2026 ePrivacy derogation, voluntary scanning of private communications, end-to-end encryption and the surveillance architecture imagined by Watch Dogs.">
+<meta name="author" content="Nikolaos Bermparis">
+<link rel="canonical" href="https://n-bermparis.xyz/chat-control-watch-dogs.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nikolaos Bermparis">
+<meta property="og:title" content="When Watch Dogs Stops Feeling Fictional">
+<meta property="og:description" content="Chat Control, end-to-end encryption and the architecture of digital trust in Europe.">
+<meta property="og:url" content="https://n-bermparis.xyz/chat-control-watch-dogs.html">
+<meta property="og:image" content="https://n-bermparis.xyz/images/web/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Nikolaos Bermparis">
+<meta property="article:published_time" content="2026-07-22">
+<meta property="article:modified_time" content="2026-07-22">
+<meta property="article:section" content="Technology &amp; Society">
+<meta property="article:tag" content="Chat Control">
+<meta property="article:tag" content="End-to-end encryption">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "When Watch Dogs Stops Feeling Fictional",
+  "alternativeHeadline": "Chat Control, end-to-end encryption and the architecture of digital trust in Europe",
+  "description": "An analysis of the EU's 2026 ePrivacy derogation, voluntary scanning of private communications, end-to-end encryption and the surveillance architecture imagined by Watch Dogs.",
+  "datePublished": "2026-07-22",
+  "dateModified": "2026-07-22",
+  "inLanguage": "en",
+  "articleSection": "Technology & Society",
+  "keywords": ["Chat Control", "ePrivacy", "end-to-end encryption", "surveillance", "digital policy"],
+  "url": "https://n-bermparis.xyz/chat-control-watch-dogs.html",
+  "mainEntityOfPage": "https://n-bermparis.xyz/chat-control-watch-dogs.html",
+  "image": "https://n-bermparis.xyz/images/web/og-default.jpg",
+  "author": {"@type": "Person", "@id": "https://n-bermparis.xyz/#person", "name": "Nikolaos Bermparis", "url": "https://n-bermparis.xyz/"},
+  "publisher": {"@type": "Person", "@id": "https://n-bermparis.xyz/#person", "name": "Nikolaos Bermparis"},
+  "isPartOf": {"@type": "Blog", "name": "Journal", "url": "https://n-bermparis.xyz/journal/"}
+}
+</script>
 </head>
+<body data-section="journal">
+<!-- site-header:start (generated by tools/site.py sync) -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="nav__brand" href="index.html">Nikolaos Bermparis</a>
+    <span class="nav__field">Cybersecurity &amp; post-quantum cryptography</span>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-bars" aria-hidden="true"></span>Menu
+    </button>
+    <ul class="nav__menu" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="journal/index.html" aria-current="true">Journal</a></li>
+      <li><a href="wiki.html">Wiki</a></li>
+      <li><a href="contact/secure.html">Contact / CV</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- site-header:end -->
 
-<body>
+<main id="main" class="wrap">
+<article class="article">
+  <header class="article__header">
+    <p class="article__kicker"><a href="journal/index.html">Journal</a><span aria-hidden="true">/</span><a href="journal/index.html#articles">Articles</a></p>
+    <h1 class="article__title">When Watch Dogs Stops Feeling Fictional</h1>
+    <p class="article__subtitle">Chat Control, end-to-end encryption and the architecture of digital trust in Europe</p>
+    <p class="article__meta">By <a href="index.html">Nikolaos Bermparis</a><span class="sep" aria-hidden="true">·</span>Privacy, Cybersecurity &amp; Digital Policy<span class="sep" aria-hidden="true">·</span>Published <time datetime="2026-07-22">22 July 2026</time><span class="sep" aria-hidden="true">·</span><span data-reading-time>8 min read</span></p>
+  </header>
 
-<nav class="navbar">
-    <div class="container nav-inner">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">Contents</h2>
+    <ol>
+      <li><a href="#what-actually-happened">What Actually Happened?</a></li>
+      <li><a href="#what-the-council-text">What the Council Text Would Permit</a></li>
+      <li><a href="#what-the-measure-is">What the Measure Is Not</a></li>
+      <li><a href="#the-encryption-question">The Encryption Question</a></li>
+      <li><a href="#why-watch-dogs-is">Why Watch Dogs Is a Useful Metaphor</a></li>
+      <li><a href="#false-positives-are-not">False Positives Are Not Merely Statistical</a></li>
+      <li><a href="#safeguards-oversight-and-remaining">Safeguards, Oversight and Remaining Risks</a></li>
+      <li><a href="#the-real-question-what">The Real Question: What Architecture Do We Normalise?</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ol>
+  </nav>
 
-        <div class="nav-left">
-            <div class="brand">Nikolaos Bermparis</div>
-            <span class="badge">Researcher • Cybersecurity &amp; PQC</span>
-        </div>
+  <div class="prose">
 
-        <button
-            class="nav-toggle"
-            id="navToggle"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-        >
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
 
-        <ul class="nav-links" id="navLinks">
-            <li><a href="index.html#home">Home</a></li>
-            <li>
-                <a
-                    href="https://github.com/N-Bermparis"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >Projects</a>
-            </li>
-            <li><a href="index.html#events">Presentations</a></li>
-            <li><a href="index.html#research">Research Topics</a></li>
-            <li><a href="library.html">Library</a></li>
-            <li><a href="wiki.html">Wiki</a></li>
-            <li><a href="contact/secure.html">Contact / CV</a></li>
-        </ul>
-
-    </div>
-</nav>
-
-<main class="container">
-
-    <header class="hero">
-        <h1>When Watch Dogs Stops Feeling Fictional</h1>
-        <h2>Chat Control, end-to-end encryption and the architecture of digital trust in Europe</h2>
-
-        <div class="meta-info">
-            By Nikolaos Bermparis &nbsp;|&nbsp; Privacy, Cybersecurity &amp; Digital Policy
-            &nbsp;|&nbsp; July 2026
-        </div>
-    </header>
-
-    <article class="scientific-content">
-
-        <p>
+        <p class="abstract">
             <strong>Abstract.</strong>
             In <em>Watch Dogs</em>, the fictional Central Operating System (ctOS) connects
             infrastructure, communications and personal information through a system presented
@@ -316,13 +112,13 @@
             technically inspectable by default?
         </p>
 
-        <figure>
+        <figure class="figure--photo">
             <img
                 src="https://media.wired.com/photos/6a4ea8598a37b44461cc7389/master/w_2240,c_limit/Politics_EuropeanParliamentsaysyestochat%20controlbill_v4.jpg"
                 referrerpolicy="no-referrer"
                 loading="lazy"
                 alt="European Parliament chamber used to illustrate the Chat Control debate"
-                class="fixed-size-img"
+                decoding="async"
             >
             <figcaption>
                 Figure 1: The 2026 debate concerns a temporary ePrivacy derogation permitting
@@ -337,7 +133,7 @@
         </figure>
 
         <div class="status-box">
-            <h3>Legislative status - 22 July 2026</h3>
+            <p class="callout__title">Legislative status - 22 July 2026</p>
             <p>
                 The European Parliament adopted amendments to the Council’s position on
                 9 July 2026. The amended position was then returned to the Council, which has
@@ -347,7 +143,7 @@
         </div>
 
 
-        <h2>1. What Actually Happened?</h2>
+        <h2 id="what-actually-happened">1. What Actually Happened?</h2>
 
         <p>
             The official proposal is not titled “Chat Control.” That name is used mainly by
@@ -394,7 +190,7 @@
         </p>
 
 
-        <h2>2. What the Council Text Would Permit</h2>
+        <h2 id="what-the-council-text">2. What the Council Text Would Permit</h2>
 
         <p>
             The Council text would create a narrow legal exception to the confidentiality rules
@@ -428,13 +224,13 @@
             the scope of the Council text.
         </p>
 
-        <figure>
+        <figure class="figure--photo">
             <img
                 src="https://static.wikia.nocookie.net/watchdogscombined/images/6/66/CtOS_Map.jpg/revision/latest?cb=20140416165607"
                 referrerpolicy="no-referrer"
                 loading="lazy"
                 alt="Map of the fictional ctOS network from Watch Dogs"
-                class="fixed-size-img contain-img"
+                decoding="async"
             >
             <figcaption>
                 Figure 2: ctOS visualises the risk of treating a network as a single layer of
@@ -450,7 +246,7 @@
         </figure>
 
 
-        <h2>3. What the Measure Is Not</h2>
+        <h2 id="what-the-measure-is">3. What the Measure Is Not</h2>
 
         <p>
             The public debate often collapses several different proposals into a single phrase.
@@ -459,6 +255,7 @@
             accurate description of the text considered in July 2026.
         </p>
 
+        <div class="table-wrap">
         <table class="comparison-table">
             <thead>
                 <tr>
@@ -498,9 +295,10 @@
                 </tr>
             </tbody>
         </table>
+        </div>
 
         <div class="warning-box">
-            <h3>Terminology matters</h3>
+            <p class="callout__title">Terminology matters</p>
             <p>
                 “Chat Control” can refer to the temporary ePrivacy derogation, the separate
                 permanent child sexual abuse regulation proposed in 2022, or the broader
@@ -510,7 +308,7 @@
         </div>
 
 
-        <h2>4. The Encryption Question</h2>
+        <h2 id="the-encryption-question">4. The Encryption Question</h2>
 
         <p>
             End-to-end encryption is designed so that plaintext is available only at the
@@ -530,7 +328,7 @@
         </p>
 
         <div class="analysis-box">
-            <h3>The core technical tension</h3>
+            <p class="callout__title">The core technical tension</p>
             <p>
                 A provider cannot inspect end-to-end encrypted plaintext in the middle of the
                 network without changing the security model. Inspection must occur before
@@ -542,15 +340,15 @@
         </div>
 
 
-        <h2>5. Why Watch Dogs Is a Useful Metaphor</h2>
+        <h2 id="why-watch-dogs-is">5. Why Watch Dogs Is a Useful Metaphor</h2>
 
-        <figure>
+        <figure class="figure--photo">
             <img
                 src="https://img.goodfon.com/original/2560x1600/b/39/watch-dogs-storozhevye-psy-7516.jpg"
                 referrerpolicy="no-referrer"
                 loading="lazy"
                 alt="Watch Dogs artwork showing a connected and surveilled city"
-                class="fixed-size-img"
+                decoding="async"
             >
             <figcaption>
                 Figure 3: In <em>Watch Dogs</em>, ctOS links city infrastructure and personal
@@ -590,7 +388,7 @@
         </p>
 
 
-        <h2>6. False Positives Are Not Merely Statistical</h2>
+        <h2 id="false-positives-are-not">6. False Positives Are Not Merely Statistical</h2>
 
         <p>
             Detection at scale is often described in terms of accuracy percentages. Yet even a
@@ -619,7 +417,7 @@
         </p>
 
 
-        <h2>7. Safeguards, Oversight and Remaining Risks</h2>
+        <h2 id="safeguards-oversight-and-remaining">7. Safeguards, Oversight and Remaining Risks</h2>
 
         <p>
             The proposed safeguards include data-protection impact assessments, consultation with
@@ -637,13 +435,13 @@
             occur, and whether remedies are available before irreversible harm is caused.
         </p>
 
-        <figure>
+        <figure class="figure--photo">
             <img
                 src="https://www.digitaltrends.com/tachyon/2014/05/Watch-Dogs-ctOS-Towers.jpg?fit=1500%2C1000"
                 referrerpolicy="no-referrer"
                 loading="lazy"
                 alt="ctOS tower from Watch Dogs representing centralised network control"
-                class="fixed-size-img"
+                decoding="async"
             >
             <figcaption>
                 Figure 4: The ctOS tower is a visual metaphor for concentrated access. In real
@@ -659,7 +457,7 @@
         </figure>
 
 
-        <h2>8. The Real Question: What Architecture Do We Normalise?</h2>
+        <h2 id="the-real-question-what">8. The Real Question: What Architecture Do We Normalise?</h2>
 
         <p>
             Protecting children from sexual abuse is a legitimate and urgent public objective.
@@ -686,7 +484,7 @@
         </p>
 
 
-        <h2>9. Conclusion</h2>
+        <h2 id="conclusion">9. Conclusion</h2>
 
         <p>
             Europe’s 2026 ePrivacy debate is neither the arrival of ctOS nor an insignificant
@@ -703,14 +501,10 @@
             they become ordinary. In that sense, <em>Watch Dogs</em> remains less a prediction
             than a warning about where concentrated visibility can lead.
         </p>
+  </div>
 
-
-
-        <section
-            aria-labelledby="references-heading"
-            style="margin-top: 60px; padding-top: 20px; border-top: 1px solid #eee;"
-        >
-            <h2 id="references-heading" style="margin-top: 0;">References</h2>
+  <section class="references" aria-labelledby="references-heading">
+            <h2 id="references-heading">References</h2>
 
             <ol class="reference-list">
                 <li>
@@ -770,36 +564,31 @@
             </ol>
         </section>
 
-    </article>
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related</h2>
+    <ul>
+      <li><a href="https://www.itsecuritypro.gr/post-quantum-cryptography-ti-simainei-praktika-gia-tis-ellinikes-epicheiriseis/" hreflang="el">Post-Quantum Cryptography: What It Means in Practice for Greek Businesses</a><span>Encryption policy from another angle: what the post-quantum transition means for Greek organisations (IT Security Pro, in Greek).</span></li>
+      <li><a href="journal/between-rock-and-reason.html">Between Rock and Reason</a><span>Trust that rests on checks rather than feelings, on a rock face.</span></li>
+    </ul>
+  </aside>
 
+  <p class="back-link"><a href="journal/index.html">Back to the Journal</a></p>
+</article>
 </main>
 
-<footer>
-    <div class="container">
-        © 2026 Nikolaos Bermparis - All Rights Reserved.
-    </div>
+<!-- site-footer:start (generated by tools/site.py sync) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2025&#8211;2026 Nikolaos Bermparis. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="events.html">Talks &amp; activities</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="contact/publickey.asc">PGP key</a></li>
+      <li><a href="feed.xml">Atom feed</a></li>
+      <li><a href="https://github.com/N-Bermparis" rel="me">GitHub</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script>
-    const navToggle = document.getElementById("navToggle");
-    const navLinks = document.getElementById("navLinks");
-
-    if (navToggle && navLinks) {
-        navToggle.addEventListener("click", () => {
-            const isOpen = navLinks.classList.toggle("show");
-            navToggle.classList.toggle("open", isOpen);
-            navToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-
-        navLinks.querySelectorAll("a").forEach((link) => {
-            link.addEventListener("click", () => {
-                navLinks.classList.remove("show");
-                navToggle.classList.remove("open");
-                navToggle.setAttribute("aria-expanded", "false");
-            });
-        });
-    }
-</script>
-
+<!-- site-footer:end -->
 </body>
 </html>

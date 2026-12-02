@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Atom feed of published Journal entries. Planned and draft entries are never listed here.
+     When publishing an article: add an <entry> at the top and update the feed's <updated>. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Journal — Nikolaos Bermparis</title>
+  <subtitle>An ongoing collection of experiments, observations, and things I find worth understanding.</subtitle>
+  <link href="https://n-bermparis.xyz/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://n-bermparis.xyz/journal/" rel="alternate" type="text/html"/>
+  <id>https://n-bermparis.xyz/journal/</id>
+  <updated>2026-12-01T12:00:00Z</updated>
+  <author>
+    <name>Nikolaos Bermparis</name>
+    <uri>https://n-bermparis.xyz/</uri>
+  </author>
+  <rights>© 2025–2026 Nikolaos Bermparis</rights>
+
+  <entry>
+    <title>A Prime Suspect</title>
+    <link href="https://n-bermparis.xyz/journal/a-prime-suspect.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/journal/a-prime-suspect.html</id>
+    <published>2026-12-01T12:00:00Z</published>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="Mathematics &amp; Computation"/>
+    <summary>On Mersenne primes, distributed computing, and the pursuit of mathematical discovery.</summary>
+  </entry>
+
+  <entry>
+    <title>Secrets Between Matrices</title>
+    <link href="https://n-bermparis.xyz/journal/toys-of-cryptography/secrets-between-matrices.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/journal/toys-of-cryptography/secrets-between-matrices.html</id>
+    <published>2026-12-01T12:00:00Z</published>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="Cryptography"/>
+    <summary>Toys of Cryptography, no. 1: an introduction to matrix-based encryption through the Hill cipher.</summary>
+  </entry>
+
+  <entry>
+    <title>Between Rock and Reason</title>
+    <link href="https://n-bermparis.xyz/journal/between-rock-and-reason.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/journal/between-rock-and-reason.html</id>
+    <published>2026-12-01T12:00:00Z</published>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="Field notes: Climbing"/>
+    <summary>Notes from a first multipitch ascent in Varasova.</summary>
+  </entry>
+
+  <entry>
+    <title>When Watch Dogs Stops Feeling Fictional</title>
+    <link href="https://n-bermparis.xyz/chat-control-watch-dogs.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/chat-control-watch-dogs.html</id>
+    <published>2026-07-22T12:00:00Z</published>
+    <updated>2026-07-22T12:00:00Z</updated>
+    <category term="Technology &amp; Society"/>
+    <summary>Chat Control, end-to-end encryption and the architecture of digital trust in Europe.</summary>
+  </entry>
+
+  <entry>
+    <title>Post-Quantum Cryptography: What It Means in Practice for Greek Businesses</title>
+    <link href="https://www.itsecuritypro.gr/post-quantum-cryptography-ti-simainei-praktika-gia-tis-ellinikes-epicheiriseis/" rel="alternate" type="text/html" hreflang="el"/>
+    <id>https://www.itsecuritypro.gr/post-quantum-cryptography-ti-simainei-praktika-gia-tis-ellinikes-epicheiriseis/</id>
+    <published>2026-07-14T12:00:00Z</published>
+    <updated>2026-07-14T12:00:00Z</updated>
+    <category term="Cryptography"/>
+    <summary>What the post-quantum transition means in practice for Greek organisations. Published in IT Security Pro (in Greek).</summary>
+  </entry>
+
+  <entry>
+    <title>Harnessing Chaos: Building an Optical Entropy Source with a Plasma Ball</title>
+    <link href="https://n-bermparis.xyz/plasma-entropy.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/plasma-entropy.html</id>
+    <published>2026-01-19T12:00:00Z</published>
+    <updated>2026-04-26T12:00:00Z</updated>
+    <category term="Scientific Experiments"/>
+    <summary>A desktop-scale entropy source built from a plasma ball, a webcam, SHA-256 and HKDF.</summary>
+  </entry>
+</feed>
