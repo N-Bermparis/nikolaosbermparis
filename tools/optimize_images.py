@@ -80,6 +80,15 @@ DERIVATIVES: dict[str, list[tuple[int, str]]] = {
     "gimps/prime95-laptop.jpg": [(760, "photo")],
     "gimps/prime95-assignment.png": [(1400, "diagram")],
     "gimps/gimps-exponent-report.png": [(1400, "diagram")],
+    # Journal: A Mountain Odyssey (personal photographs)
+    "panachaiko/patras-at-dusk.jpg": [(1200, "photo")],
+    "panachaiko/tent-and-shelter.jpg": [(1200, "photo")],
+    # star-trails-over-the-shelter.jpg is served as the original JPEG: WebP loses the faint trails
+    "panachaiko/moonlit-ascent.jpg": [(760, "photo")],
+    "panachaiko/first-light.jpg": [(760, "photo")],
+    "panachaiko/sunrise-at-palavos.jpg": [(1200, "photo")],
+    "panachaiko/summit-marker.jpg": [(760, "photo")],
+    "panachaiko/return-to-the-shelter.jpg": [(760, "photo")],
     # Library page
     "tree.png": [(360, "diagram")],
 }
