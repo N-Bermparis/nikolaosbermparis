@@ -7,7 +7,7 @@
   <link href="https://n-bermparis.xyz/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://n-bermparis.xyz/journal/" rel="alternate" type="text/html"/>
   <id>https://n-bermparis.xyz/journal/</id>
-  <updated>2026-12-01T12:00:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <author>
     <name>Nikolaos Bermparis</name>
     <uri>https://n-bermparis.xyz/</uri>
@@ -42,6 +42,16 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <category term="Field notes: Climbing"/>
     <summary>Notes from a first multipitch ascent in Varasova.</summary>
+  </entry>
+
+  <entry>
+    <title>A Mountain Odyssey</title>
+    <link href="https://n-bermparis.xyz/journal/a-mountain-odyssey.html" rel="alternate" type="text/html"/>
+    <id>https://n-bermparis.xyz/journal/a-mountain-odyssey.html</id>
+    <published>2026-07-25T12:00:00Z</published>
+    <updated>2026-07-25T12:00:00Z</updated>
+    <category term="Field Notes"/>
+    <summary>A night ascent of Panachaiko, from the lights of Patras to sunrise at 1,926 metres.</summary>
   </entry>
 
   <entry>

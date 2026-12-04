@@ -29,6 +29,9 @@
   "Secrets Between Matrices" (Hill cipher, verified examples and code).
 - `journal/between-rock-and-reason.html`: Varasova field notes with personal
   photographs and a history of the crag from four climbing guides.
+- `journal/a-mountain-odyssey.html`: Panachaiko field notes, a night ascent to
+  Palavos (1,926 m) on 25–26 July 2026, with the author's photographs and
+  the night sky of that weekend.
 - `404.html`.
 
 ### Existing content

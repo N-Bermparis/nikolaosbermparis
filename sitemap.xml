@@ -2,10 +2,11 @@
 <!-- Published pages only. Never list drafts, planned articles or 404.html.
      `py tools/site.py check` verifies every entry. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://n-bermparis.xyz/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://n-bermparis.xyz/research.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://n-bermparis.xyz/events.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://n-bermparis.xyz/journal/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://n-bermparis.xyz/journal/a-mountain-odyssey.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://n-bermparis.xyz/journal/a-prime-suspect.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://n-bermparis.xyz/journal/between-rock-and-reason.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://n-bermparis.xyz/journal/toys-of-cryptography/</loc><lastmod>2026-12-01</lastmod></url>
